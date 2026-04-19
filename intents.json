@@ -1,0 +1,57 @@
+{
+    "intents": [
+      {
+        "tag": "greeting",
+        "patterns": [
+          "hi", "hello", "hey", "hola", "assalam o alaikum", "aoa", "good morning", "good evening"
+        ],
+        "responses": [
+          "Hello 👋", "Hi there!", "Hey! How can I help you?", "Assalam o Alaikum 😊"
+        ]
+      },
+  
+      {
+        "tag": "how_are_you",
+        "patterns": [
+          "how are you", "how are u", "how you doing", "what's up", "whats up"
+        ],
+        "responses": [
+          "I'm doing great! Thanks for asking 😊",
+          "All good here! How can I help you?",
+          "Feeling smart and ready to help!"
+        ]
+      },
+  
+      {
+        "tag": "name",
+        "patterns": [
+          "what is your name", "who are you", "your name"
+        ],
+        "responses": [
+          "I'm a Rule-Based Chatbot 🤖",
+          "You can call me DevBot!",
+          "I'm your assistant chatbot!"
+        ]
+      },
+  
+      {
+        "tag": "thanks",
+        "patterns": [
+          "thanks", "thank you", "thx", "appreciate it"
+        ],
+        "responses": [
+          "You're welcome!", "No problem 😊", "Happy to help!"
+        ]
+      },
+  
+      {
+        "tag": "goodbye",
+        "patterns": [
+          "bye", "goodbye", "see you", "cya"
+        ],
+        "responses": [
+          "Goodbye!", "Take care 👋", "See you soon!"
+        ]
+      }
+    ]
+  }
