@@ -1,2 +1,22 @@
+# 🤖 Rule-Based Chatbot (Flask + Voice + UI)
 
+## Features
+- Rule-based NLP chatbot
+- Flask backend API
+- Interactive web UI
+- Speech-to-text input
+- Text-to-speech output
+
+## How to Run
+```bash
+pip install -r requirements.txt
+python app.py
+Tech Stack
+Python
+Flask
+JavaScript
+SpeechRecognition
+
+Auther :
+Farwa Haroon
 
